@@ -1,0 +1,20 @@
+======================================================================
+RECYCLEVISION BEST MODEL SUMMARY
+======================================================================
+
+Best Model               : EfficientNetB0 Fine-Tuned
+Rank                     : 1
+Test Accuracy (%)        : 96.99
+Test Loss                : 0.1112
+Macro Precision          : 0.9618
+Macro Recall             : 0.9627
+Macro F1                 : 0.9620
+Weighted Precision       : 0.9705
+Weighted Recall          : 0.9699
+Weighted F1              : 0.9700
+Correct Predictions      : 2258
+Incorrect Predictions    : 70
+Prediction Error (%)     : 3.01
+Improvement over Baseline: 28.00%
+
+======================================================================

@@ -1,0 +1,35 @@
+======================================================================
+RECYCLEVISION EFFICIENTNETB0 TEST EVALUATION
+======================================================================
+
+MODEL
+----------------------------------------------------------------------
+Model                       : saved_models\efficientnet_best.keras
+
+TEST DATASET
+----------------------------------------------------------------------
+Total Test Images           : 2328
+Correct Predictions         : 2237
+Incorrect Predictions       : 91
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------
+Test Loss                   : 0.1354
+Test Accuracy               : 0.9609
+Test Accuracy (%)           : 96.09%
+
+MACRO AVERAGE
+----------------------------------------------------------------------
+Macro Precision             : 0.9483
+Macro Recall                : 0.9482
+Macro F1 Score              : 0.9477
+
+WEIGHTED AVERAGE
+----------------------------------------------------------------------
+Weighted Precision          : 0.9618
+Weighted Recall             : 0.9609
+Weighted F1 Score           : 0.9610
+
+======================================================================
+EFFICIENTNETB0 TEST EVALUATION COMPLETE
+======================================================================

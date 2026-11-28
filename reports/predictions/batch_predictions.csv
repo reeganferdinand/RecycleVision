@@ -1,0 +1,7 @@
+Image,Prediction,Confidence (%)
+green-glass1.jpg,green-glass,99.86
+green-glass7.jpg,green-glass,100.0
+green-glass17.jpg,green-glass,99.8
+green-glass24.jpg,green-glass,100.0
+green-glass37.jpg,green-glass,99.91
+green-glass39.jpg,green-glass,100.0

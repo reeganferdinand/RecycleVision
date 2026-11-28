@@ -1,0 +1,73 @@
+# ============================
+# Virtual Environment
+# ============================
+
+venv/
+.venv/
+env/
+
+# ============================
+# Python
+# ============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ============================
+# VS Code
+# ============================
+
+.vscode/
+
+# ============================
+# PyCharm
+# ============================
+
+.idea/
+
+# ============================
+# Environment Variables
+# ============================
+
+.env
+
+# ============================
+# OS Files
+# ============================
+
+.DS_Store
+Thumbs.db
+
+# ============================
+# Jupyter
+# ============================
+
+.ipynb_checkpoints/
+
+# ============================
+# Temporary Files
+# ============================
+
+temp/
+
+# ===============================
+# Trained Models
+# ===============================
+
+saved_models/*
+!saved_models/class_names.json
+
+# ============================
+# Generated Reports
+# ============================
+
+reports/figures/*
+
+# Dataset
+data/raw/
+
+# Keep directory structure
+!reports/figures/.gitkeep
+!reports/predictions/.gitkeep
+!reports/metrics/.gitkeep

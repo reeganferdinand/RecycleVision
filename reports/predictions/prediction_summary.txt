@@ -1,0 +1,8 @@
+======================================================================
+RECYCLEVISION IMAGE PREDICTION
+======================================================================
+
+Image               : biological5.jpg
+Image Size          : 269 x 187
+Predicted Class     : biological
+Confidence          : 100.00%

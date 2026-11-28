@@ -1,0 +1,36 @@
+======================================================================
+RECYCLEVISION MOBILENETV2 FINE-TUNING SUMMARY
+======================================================================
+
+Training Stage            : MobileNetV2 Fine-Tuning
+
+Starting Model:
+saved_models\mobilenet_best.keras
+
+Fine-Tuning Configuration
+----------------------------------------------------------------------
+Backbone                   : mobilenetv2_1.00_224
+Fine-Tune Region           : Last 30 layers
+Trainable Backbone Layers  : 19
+Initial Learning Rate      : 1e-05
+
+TRAINING
+----------------------------------------------------------------------
+Epochs Requested           : 15
+Epochs Completed           : 9
+
+Best Epoch                 : 5
+Best Validation Loss       : 0.1758
+Validation Accuracy
+at Best Loss               : 0.9493
+
+Final Training Accuracy    : 0.9955
+Final Validation Accuracy  : 0.9497
+
+Best Fine-Tuned Model:
+saved_models\mobilenet_finetuned_best.keras
+
+Final Fine-Tuned Model:
+saved_models\mobilenet_finetuned_final.keras
+
+======================================================================

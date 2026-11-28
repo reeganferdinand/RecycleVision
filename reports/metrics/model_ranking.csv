@@ -1,0 +1,6 @@
+Rank,Model,Test Accuracy,Test Loss,Macro F1,Weighted F1
+1,EfficientNetB0 Fine-Tuned,96.99,0.1112,0.962,0.97
+2,EfficientNetB0,96.09,0.1354,0.9477,0.961
+3,MobileNetV2 Fine-Tuned,95.62,0.1476,0.9418,0.9561
+4,MobileNetV2,93.38,0.2185,0.9078,0.9336
+5,Custom CNN,68.99,0.9544,0.6457,0.6782

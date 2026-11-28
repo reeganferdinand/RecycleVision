@@ -1,0 +1,29 @@
+======================================================================
+RECYCLEVISION CUSTOM CNN TRAINING SUMMARY
+======================================================================
+
+Training Mode             : Resumed Training
+Resumed After             : Epoch 8
+Target Epoch              : 30
+
+Epochs This Session       : 14
+Total Epoch Reached       : 22
+
+Previous Best Val Loss    : 1.3202
+
+Best Epoch This Session   : 17
+Best Val Loss This Session: 0.9999
+Val Accuracy at Best Loss : 0.6803
+
+Overall Best Val Loss     : 0.9999
+
+Final Training Accuracy   : 0.6845
+Final Validation Accuracy : 0.6562
+
+Best Model:
+saved_models\custom_cnn_best.keras
+
+Final Model:
+saved_models\custom_cnn_final.keras
+
+======================================================================

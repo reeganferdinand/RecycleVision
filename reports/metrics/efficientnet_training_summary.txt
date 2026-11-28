@@ -1,0 +1,25 @@
+
+======================================================================
+RECYCLEVISION EFFICIENTNETB0 TRAINING SUMMARY
+======================================================================
+
+Training Stage            : Transfer Learning - Frozen Backbone
+
+Epochs Requested          : 20
+Epochs Completed          : 20
+
+Best Epoch                : 19
+Best Validation Loss      : 0.1633
+Validation Accuracy
+at Best Loss              : 0.9502
+
+Final Training Accuracy   : 0.9622
+Final Validation Accuracy : 0.9497
+
+Best Model:
+saved_models\efficientnet_best.keras
+
+Final Model:
+saved_models\efficientnet_final.keras
+
+======================================================================

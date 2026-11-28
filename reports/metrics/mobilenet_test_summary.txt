@@ -1,0 +1,35 @@
+======================================================================
+RECYCLEVISION MOBILENETV2 TEST EVALUATION
+======================================================================
+
+MODEL
+----------------------------------------------------------------------
+Model                       : saved_models\mobilenet_best.keras
+
+TEST DATASET
+----------------------------------------------------------------------
+Total Test Images           : 2328
+Correct Predictions         : 2174
+Incorrect Predictions       : 154
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------
+Test Loss                   : 0.2185
+Test Accuracy               : 0.9338
+Test Accuracy (%)           : 93.38%
+
+MACRO AVERAGE
+----------------------------------------------------------------------
+Macro Precision             : 0.9091
+Macro Recall                : 0.9078
+Macro F1 Score              : 0.9078
+
+WEIGHTED AVERAGE
+----------------------------------------------------------------------
+Weighted Precision          : 0.9343
+Weighted Recall             : 0.9338
+Weighted F1 Score           : 0.9336
+
+======================================================================
+MOBILENETV2 TEST EVALUATION COMPLETE
+======================================================================

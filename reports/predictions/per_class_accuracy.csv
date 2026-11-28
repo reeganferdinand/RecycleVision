@@ -1,0 +1,13 @@
+Class,Total Images,Correct Predictions,Incorrect Predictions,Accuracy (%)
+battery,945,932,13,98.62
+biological,985,979,6,99.39
+brown-glass,607,604,3,99.51
+cardboard,891,872,19,97.87
+clothes,5325,5273,52,99.02
+green-glass,629,622,7,98.89
+metal,769,727,42,94.54
+paper,1050,1006,44,95.81
+plastic,865,794,71,91.79
+shoes,1977,1971,6,99.7
+trash,697,672,25,96.41
+white-glass,775,745,30,96.13

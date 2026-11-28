@@ -1,0 +1,22 @@
+[
+  {
+    "ticket_id": "RV-MUN-68507",
+    "created_at": "2026-11-16 09:11:16",
+    "waste_type": "Plastic",
+    "location_address": "Town Hall, Coimbatore - 641001",
+    "municipality_zone": "CCMC Central Zone - Town Hall Main Office",
+    "contact_name": "Citizen",
+    "contact_phone": "Not Provided",
+    "collector": {
+      "id": "cbe-ccmc-fleet",
+      "name": "CCMC Rapid Garbage Collection Fleet",
+      "phone": "+91 422 2302323",
+      "whatsapp": "+919443723023",
+      "type": "Municipal Authority"
+    },
+    "status": "Collector Dispatched",
+    "eta": "30 - 45 mins",
+    "notes": "Pickup requested via RecycleVision citizen portal.",
+    "ai_verified": false
+  }
+]

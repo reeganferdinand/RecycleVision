@@ -1,0 +1,104 @@
+======================================================================
+RECYCLEVISION - EXPLORATORY DATA ANALYSIS REPORT
+======================================================================
+
+1. DATASET SUMMARY
+----------------------------------------------------------------------
+Total Images               : 15515
+Total Classes              : 12
+Corrupted Images           : 0
+Image Formats              : .jpg
+
+2. CLASS DISTRIBUTION
+----------------------------------------------------------------------
+battery                945 images (  6.09%)
+biological             985 images (  6.35%)
+brown-glass            607 images (  3.91%)
+cardboard              891 images (  5.74%)
+clothes               5325 images ( 34.32%)
+green-glass            629 images (  4.05%)
+metal                  769 images (  4.96%)
+paper                 1050 images (  6.77%)
+plastic                865 images (  5.58%)
+shoes                 1977 images ( 12.74%)
+trash                  697 images (  4.49%)
+white-glass            775 images (  5.00%)
+
+3. CLASS DISTRIBUTION STATISTICS
+----------------------------------------------------------------------
+Mean Images per Class      : 1292.92
+Median Images per Class    : 878.00
+Standard Deviation         : 1263.40
+Coefficient of Variation   : 0.98
+
+4. CLASS IMBALANCE ANALYSIS
+----------------------------------------------------------------------
+Majority Class             : clothes
+Majority Class Images      : 5325
+Minority Class             : brown-glass
+Minority Class Images      : 607
+Majority / Minority Ratio  : 8.77:1
+Imbalance Assessment       : Highly Imbalanced
+
+5. IMAGE RESOLUTION ANALYSIS
+----------------------------------------------------------------------
+Minimum Width              : 51 px
+Maximum Width              : 888 px
+Average Width              : 349.82 px
+Median Width               : 400.00 px
+Minimum Height             : 100 px
+Maximum Height             : 936 px
+Average Height             : 351.71 px
+Median Height              : 384.00 px
+
+6. ASPECT RATIO ANALYSIS
+----------------------------------------------------------------------
+Minimum Aspect Ratio       : 0.128
+Maximum Aspect Ratio       : 5.020
+Average Aspect Ratio       : 1.084
+Median Aspect Ratio        : 1.000
+
+7. IMAGE ORIENTATION
+----------------------------------------------------------------------
+Landscape                :   7003 ( 45.14%)
+Portrait                 :   6171 ( 39.77%)
+Square                   :   2341 ( 15.09%)
+
+8. PIXEL & COLOR ANALYSIS
+----------------------------------------------------------------------
+Average Red Channel        : 167.78
+Average Green Channel      : 157.11
+Average Blue Channel       : 149.31
+Average Image Brightness   : 159.41
+Median Image Brightness    : 154.29
+Brightness Std             : 43.92
+
+9. KEY EDA FINDINGS
+----------------------------------------------------------------------
+- Dataset contains 15,515 valid garbage images across 12 classes.
+- No corrupted images were detected.
+- All detected images use JPG format.
+- The dataset is highly imbalanced.
+- Clothes is the dominant class, representing approximately 34.32% of the dataset.
+- Brown-glass is the smallest class, representing approximately 3.91%.
+- Image dimensions and aspect ratios vary considerably.
+- Landscape and portrait images are both common, while only about 15% of images are square.
+- Pixel intensity analysis shows a large concentration of bright pixels, including a strong peak near 255.
+- Images exhibit substantial variation in overall brightness.
+
+10. PREPROCESSING RECOMMENDATIONS
+----------------------------------------------------------------------
+- Standardize model input dimensions to 224 x 224 pixels.
+- Preserve image aspect ratio where practical to reduce geometric distortion.
+- Convert all model inputs to RGB.
+- Apply model-appropriate pixel preprocessing/normalization.
+- Use training-only data augmentation to improve generalization.
+- Consider brightness augmentation because lighting varies substantially across the dataset.
+- Address class imbalance during model training.
+- Use stratified train, validation, and test splits where possible.
+- Evaluate macro precision, macro recall and macro F1-score in addition to overall accuracy.
+- Inspect the confusion matrix for class-specific misclassification.
+
+======================================================================
+END OF RECYCLEVISION EDA REPORT
+======================================================================
